@@ -519,5 +519,5 @@ p{margin:0 0 1.05em;max-width:64ch}
   size(); if(!still) raf=requestAnimationFrame(step);
 })();
 </script>
-</body>
+<style>#lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}#lb img{max-width:94vw;max-height:94vh}img{cursor:zoom-in}</style><div id=lb><img></div><script>document.querySelectorAll("img").forEach(i=>i.onclick=()=>{lb.style.display="flex";lb.querySelector("img").src=i.src});lb.onclick=()=>lb.style.display="none"</script></body>
 </html>
