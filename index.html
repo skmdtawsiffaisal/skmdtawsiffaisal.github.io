@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK MD Tawsif Faisal</title>
+<meta name="claude:search" content="Personal site of SK MD Tawsif Faisal, an environmental systems researcher in Dornbirn, Austria. It covers his sustainability reporting and ESG data work, his modelling and life cycle assessment projects, two peer-reviewed conference papers, field research in the Rohingya camps, education, methods, rugby, and photographs from his work, studies, hiking, skiing, shadow dance and his rugby club. Dark and cinematic, with comets drifting behind the title, huge section numerals and a hot amber-to-coral spectrum. An academic portfolio or CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: dark full-bleed bands, each section opened by an oversized numeral. Heat ramp runs cool to hot down the page. */
+:root{
+  --ground:#080b14; --surface:#101728; --raise:#18203444; --ink:#eef2fa; --muted:#8e9bb5;
+  --line:#222d45; --hot:#ff6a3d; --glow:#ffc24b; --cool:#3fd0e0;
+  --display:"Fraunces",Georgia,serif; --body:"DM Sans",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);
+  font-size:16.5px;line-height:1.64;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+a{color:var(--glow);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--hot)}
+a:focus-visible{outline:2px solid var(--cool);outline-offset:3px;border-radius:3px}
+.fig{font-family:var(--mono);font-weight:700;font-variant-numeric:tabular-nums;
+  background:linear-gradient(90deg,var(--glow),var(--hot));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:radial-gradient(120% 90% at 15% 0%,#1b2338 0%,#0a0e1a 55%,#080b14 100%)}
+#flow{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;z-index:1;padding-top:80px;padding-bottom:64px}
+.hero .top{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.pf{width:104px;height:104px;border-radius:50%;flex:none;object-fit:cover;
+  box-shadow:0 0 0 2px var(--hot),0 0 36px -4px var(--hot),0 0 70px -10px var(--glow)}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(2.5rem,8.5vw,4.6rem);
+  line-height:.95;margin:0;letter-spacing:-.03em;text-wrap:balance;
+  background:linear-gradient(104deg,#fff 10%,var(--glow) 52%,var(--hot) 88%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-family:var(--display);font-weight:400;font-style:italic;
+  font-size:clamp(1.15rem,3.2vw,1.6rem);line-height:1.34;color:var(--ink);
+  margin:26px 0 0;max-width:24ch;text-wrap:balance}
+.where{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--cool);margin:16px 0 0}
+.avail{display:inline-block;font-family:var(--mono);font-size:.7rem;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--glow);border:1px solid #4a3a1c;border-radius:999px;
+  padding:5px 14px;margin:14px 0 0;background:#1a1409}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;
+  padding:11px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--line);
+  color:var(--ink);background:var(--surface);transition:border-color .2s,color .2s}
+.btn:hover{border-color:var(--hot);color:var(--glow)}
+.btn.primary{background:linear-gradient(100deg,var(--hot),var(--glow));color:#160d06;
+  border-color:transparent;font-weight:700}
+.btn.primary:hover{color:#160d06;filter:brightness(1.08)}
+</style>
+<header class="hero">
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="top">
+      <img class="pf" src="img/portrait.jpg" alt="SK MD Tawsif Faisal">
+      <h1>SK MD<br>Tawsif Faisal</h1>
+    </div>
+    <p class="tag">I model environmental systems where the measurements are incomplete.</p>
+    <p class="where">Dornbirn, Austria &nbsp;/&nbsp; Deutsch B1, English C2</p>
+    <p class="avail">Open to sustainability and ESG roles</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:skmdtawsiffaisal@gmail.com">Get in touch</a>
+      <a class="btn" href="#work">Selected work</a>
+      <a class="btn" href="#publications">Publications</a>
+    </div>
+  </div>
+</header>
+
+<style>
+section{padding:76px 0 0;position:relative}
+.num{font-family:var(--display);font-weight:900;font-size:clamp(4.5rem,13vw,8rem);
+  line-height:.8;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px var(--line);
+  margin:0 0 -.26em;pointer-events:none;user-select:none}
+.lbl{font-family:var(--mono);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--hot);margin:0 0 1.1em;position:relative}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,4vw,2.1rem);
+  margin:0 0 .55em;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0 0 1.05em;max-width:64ch}
+.lede{font-size:1.16rem;color:var(--ink)}
+.dim{color:var(--muted)}
+</style>
+<div class="wrap">
+
+<section id="about">
+  <p class="num">01</p>
+  <p class="lbl">About</p>
+  <p class="lede">Most of my work sits between life cycle assessment, simulation, and the
+  unglamorous business of getting usable data out of real factories and real households.</p>
+  <p class="dim">I spent three and a half years as a research engineer at an accredited
+  industrial research institute in Austria. I ran the collection and validation of
+  environmental and energy data across more than six production sites, designed the indicator
+  system and the plausibility checks behind it, and wrote methodology and narrative sections
+  of a published sustainability report. My working knowledge covers CSRD and ESRS, the EU
+  Taxonomy, CBAM, ESPR and the GHG Protocol across Scopes 1 to 3. I contributed to Taxonomy
+  analyses rather than leading them, which is worth saying plainly.</p>
+  <p class="dim">Before Europe I did field research in Bangladesh. The common thread across
+  all of it is estimating what a system is doing when you cannot observe all of it, and being
+  honest in the write-up about which parts were estimated.</p>
+</section>
+
+<section id="skills">
+  <p class="num">02</p>
+  <p class="lbl">What I do</p>
+  <div class="tools">
+    <div class="tcard"><h4>Reporting and regulation</h4><p>CSRD and ESRS, EU Taxonomy, CBAM,
+      ESPR, EcoVadis, GHG Protocol Scopes 1 to 3. Methodology and narrative sections of a
+      published sustainability report.</p></div>
+    <div class="tcard"><h4>Environmental data systems</h4><p>Collection and validation across
+      more than six production sites. Indicator design, plausibility checks, supplier and
+      supply chain data acquisition, KPI systems for industrial manufacturers.</p></div>
+    <div class="tcard"><h4>Assessment</h4><p>LCA to ISO 14040 and 14044, life cycle costing,
+      Product Environmental Footprint and the Circular Footprint Formula, material flow
+      analysis, resource criticality (SCARCE, ESSENZ).</p></div>
+    <div class="tcard"><h4>Modelling and tools</h4><p>Agent-based simulation (AnyLogic),
+      stochastic bottom-up demand (RAMP), techno-economic optimisation (MicroGridsPy).
+      Python with pandas, R, openLCA, ecoinvent, QGIS.</p></div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;gap:14px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);
+  border-radius:4px;padding:22px 24px 20px 26px;overflow:hidden;
+  transition:border-color .22s,transform .22s}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,var(--c1),var(--c2))}
+.card:hover{border-color:#36446a;transform:translateX(3px)}
+.ch{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:.5em}
+.ch h3{font-family:var(--display);font-weight:700;font-size:1.22rem;margin:0;letter-spacing:-.01em}
+.yr{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.06em;
+  text-transform:uppercase;white-space:nowrap}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card p strong{color:var(--ink);font-weight:500}
+.card .shot{margin:16px 0 0;max-width:210px}
+.strip{display:flex;gap:10px;margin:18px 0 2px;flex-wrap:wrap}
+.strip figure{margin:0;flex:1 1 170px;min-width:0}
+.strip img{width:100%;height:168px;object-fit:cover;display:block;border-radius:5px;
+  border:1px solid var(--line);box-shadow:0 14px 34px -16px #000}
+.strip figcaption{font-family:var(--mono);font-size:.62rem;color:var(--muted);
+  letter-spacing:.1em;text-transform:uppercase;margin-top:8px;line-height:1.6}
+</style>
+<section id="work">
+  <p class="num">03</p>
+  <p class="lbl">Selected work</p>
+  <div class="grid">
+
+    <article class="card" style="--c1:#3fd0e0;--c2:#4a9ae0">
+      <div class="ch"><h3>Tridonic 3R</h3><span class="yr">2022–2025 · V-Research</span></div>
+      <p>An agent-based model of return flows for LED drivers, covering collection,
+      refurbishment and recycling, with <strong>life cycle costing built into the same
+      simulation</strong> rather than bolted on afterwards. Three years. Funded in part by a
+      competitively awarded fellowship from the Austrian Federal Ministry for Climate Action,
+      <span class="fig">EUR 10,000</span>.</p>
+    </article>
+
+    <article class="card" style="--c1:#4a9ae0;--c2:#8b6ce0">
+      <div class="ch"><h3>MaCSus</h3><span class="yr">2023–2026 · ACR sector project</span></div>
+      <p>Raw material criticality across <span class="fig">156</span> companies with three
+      in-depth case studies. I ran the one on clinker and specialised cement additives,
+      synthesising the SCARCE and ESSENZ methods into a working model and computing market
+      concentration through a proxy market-share model, cross-validated against historical
+      price data. Natural pozzolans came out above <span class="fig">8,000</span> on a
+      Herfindahl-Hirschman index where <span class="fig">2,500</span> is already called high.</p>
+      <div class="strip">
+        <figure>
+          <img src="img/acr.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal with the MaCSus project group at an ACR meeting">
+          <figcaption>ACR project meeting</figcaption>
+        </figure>
+        <figure>
+          <img src="img/sustainable-materials.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal at the Sustainable Materials Conference and Expo">
+          <figcaption>Sustainable Materials Conference</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="card" style="--c1:#8b6ce0;--c2:#d4569c">
+      <div class="ch"><h3>Heat it up</h3><span class="yr">V-Research · open source</span></div>
+      <p>A platform for monitoring solar thermal plants. Web interface, API and plotting.</p>
+    </article>
+
+    <article class="card" style="--c1:#d4569c;--c2:#ff6a3d">
+      <div class="ch"><h3>Industrial symbiosis, Dornbirn</h3><span class="yr">ACE scholarship</span></div>
+      <p>Material and energy exchange between firms in one Austrian town, modelled in AnyLogic
+      on national input-output statistics.</p>
+    </article>
+
+    <article class="card" style="--c1:#ff6a3d;--c2:#ff9a3d">
+      <div class="ch"><h3>Product environmental footprint</h3><span class="yr">Hirschmann Automotive</span></div>
+      <p>The Product Environmental Footprint method and the Circular Footprint Formula applied
+      to automotive components, including supply chain data acquisition and documenting the
+      calculation logic so somebody else could repeat it.</p>
+    </article>
+
+    <article class="card" style="--c1:#ff9a3d;--c2:#ffc24b">
+      <div class="ch"><h3>Off-grid electricity in Bangladesh</h3><span class="yr">2022 · MSc thesis</span></div>
+      <p>Stochastic bottom-up load modelling in RAMP and techno-economic optimisation in
+      MicroGridsPy for <span class="fig">5</span> villages, around <span class="fig">600</span>
+      households, with multiple correspondence analysis in R on the household survey data.</p>
+    </article>
+
+    <article class="card" style="--c1:#ffc24b;--c2:#ffe08a">
+      <div class="ch"><h3>Urban metabolism of Chittagong</h3><span class="yr">BSc dissertation</span></div>
+      <p>A material and water mass balance for the city, built with material flow analysis,
+      on data I collected myself.</p>
+    </article>
+
+  </div>
+</section>
+
+<style>
+.quote{margin:84px 0 0;padding:38px 0 36px;border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:radial-gradient(90% 150% at 0% 50%,#1a1322 0%,transparent 70%)}
+.quote blockquote{margin:0;font-family:var(--display);font-weight:400;font-style:italic;
+  font-size:clamp(1.35rem,3.6vw,1.95rem);line-height:1.34;letter-spacing:-.015em;
+  max-width:22ch;text-wrap:balance}
+.quote .src{font-family:var(--mono);font-size:.76rem;color:var(--muted);
+  letter-spacing:.07em;margin:22px 0 0;max-width:62ch;line-height:1.7}
+.quote .src b{color:var(--glow);font-weight:400}
+</style>
+<div class="quote">
+  <blockquote>The numbers were the numbers, so we recommended it anyway.</blockquote>
+  <p class="src">Moving fan and television use out of the evening cut levelised cost by
+  <b>20%</b> and lifetime diesel emissions by <b>65%</b>, better than anything else we tested.
+  It also scored <b>worst in the entire study</b> on social acceptability, because it asks
+  families to go without a fan through the hottest part of a Bangladeshi afternoon.
+  We wrote that down too.</p>
+</div>
+
+<style>
+.pub{border-top:1px solid var(--line);padding:20px 0;font-size:.99rem}
+.pub:first-of-type{border-top:none}
+.pub .ti{font-family:var(--display);font-style:italic;font-size:1.08rem;color:var(--ink)}
+.pub .src{font-family:var(--mono);font-size:.74rem;color:var(--muted);
+  display:block;margin-top:.5em;letter-spacing:.04em;line-height:1.8}
+.pub .pill{display:inline-block;border:1px solid var(--cool);color:var(--cool);
+  border-radius:999px;padding:1px 9px;margin-right:8px;font-size:.68rem;letter-spacing:.09em;
+  text-transform:uppercase}
+</style>
+<section id="publications">
+  <p class="num">04</p>
+  <p class="lbl">Publications</p>
+  <div class="pub">
+    S. M. T. Faisal, A. Maran, J. Ehnberg.
+    <span class="ti">Peak Shaving and E-Cooker as Sustainable Solutions for Off-Grid Electricity in Bangladesh.</span>
+    <span class="src"><span class="pill">Peer reviewed</span>IEEE PES/IAS PowerAfrica 2023, Marrakech ·
+    <a href="https://doi.org/10.1109/POWERAFRICA57932.2023.10363250">doi:10.1109/POWERAFRICA57932.2023.10363250</a></span>
+  </div>
+  <div class="pub">
+    A. Maran, S. M. T. Faisal, J. Ehnberg.
+    <span class="ti">Sustainability Evaluation of Generation Solutions for Microgrids in Bangladesh.</span>
+    <span class="src"><span class="pill">Peer reviewed</span>IEEE PES/IAS PowerAfrica 2023, Marrakech</span>
+  </div>
+  <div class="pub">
+    S. M. T. Faisal, A. Maran.
+    <span class="ti">Sustainable Solutions for Off-grid Electricity in Developing Countries.</span>
+    <span class="src">MSc thesis, Chalmers University of Technology, 2022 ·
+    <a href="https://hdl.handle.net/20.500.12380/305605">open access</a></span>
+  </div>
+  <figure class="shot tall">
+    <img src="img/powerafrica.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal beside the IEEE PES and IAS PowerAfrica 2023 conference banner in Marrakesh">
+    <figcaption>IEEE PES/IAS PowerAfrica 2023, Marrakesh</figcaption>
+  </figure>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.tl::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--hot),var(--cool))}
+.tl li{position:relative;padding:0 0 26px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-26px;top:9px;width:10px;height:10px;
+  border-radius:50%;background:var(--ground);border:2px solid var(--hot)}
+.tl .when{font-family:var(--mono);font-size:.72rem;color:var(--cool);
+  letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:.2em}
+.tl strong{font-family:var(--display);font-weight:700;font-size:1.08rem;display:block;margin-bottom:.15em}
+.tl span.d{color:var(--muted);font-size:.96rem}
+.shot{margin:16px 0 2px;max-width:380px}
+.shot.tall{max-width:268px}
+.shot img{width:100%;height:auto;display:block;border-radius:5px;
+  border:1px solid var(--line);box-shadow:0 14px 34px -14px #000,0 0 0 1px #0006}
+.shot figcaption{font-family:var(--mono);font-size:.66rem;color:var(--muted);
+  letter-spacing:.11em;text-transform:uppercase;margin-top:9px;line-height:1.7}
+</style>
+<section id="field">
+  <p class="num">05</p>
+  <p class="lbl">Field research</p>
+  <p class="dim">Before Europe I worked on the ground in Bangladesh. It is the reason I
+  distrust tidy datasets in useful ways.</p>
+  <ul class="tl">
+    <li><span class="when">Feb – Jul 2019</span><strong>University of Southampton, Business School</strong>
+      <span class="d">Research assistant and team leader at Cox's Bazar, on the Rohingya refugee
+      crisis and its implications. Led a team of field data collectors in the camps and did
+      the analysis.</span></li>
+    <li><span class="when">Jan 2020</span><strong>Food and Agriculture Organization of the UN</strong>
+      <span class="d">Field research assistant, Cox's Bazar, on dry season plantation.</span></li>
+    <li><span class="when">Aug – Oct 2019</span><strong>IUCN</strong>
+      <span class="d">Geographic information systems.</span></li>
+    <li><span class="when">2015, 2016</span><strong>YPSA and Bangladesh Center for Communication Programs</strong>
+      <span class="d">Data collector. Youth empowerment in social development, financed by UNDP.</span></li>
+  </ul>
+</section>
+
+<section id="cv">
+  <p class="num">06</p>
+  <p class="lbl">Positions and education</p>
+  <ul class="tl">
+    <li><span class="when">2022 – 2026</span><strong>V-Research GmbH, Dornbirn</strong>
+      <span class="d">Research Engineer, Computational Sustainability. Ran environmental and
+      energy data collection and validation across more than six production sites, wrote
+      methodology and narrative sections of a published sustainability report, and contributed
+      to EU Taxonomy analyses. FFG and BMK funded projects with industrial partners.</span>
+      <figure class="shot">
+        <img src="img/v-research.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal with two colleagues in the V-Research offices in Dornbirn">
+        <figcaption>V-Research, Dornbirn</figcaption>
+      </figure></li>
+    <li><span class="when">Jun – Dec 2022</span><strong>HowGood, New York</strong>
+      <span class="d">Life cycle assessment of agricultural commodity supply chains, on
+      contract from Austria.</span></li>
+    <li><span class="when">2020 – 2022</span><strong>MSc Circular Economy</strong>
+      <span class="d">Erasmus Mundus joint degree, University of Graz and Chalmers University
+      of Technology. Taught in English.</span>
+      <div class="strip">
+        <figure>
+          <img src="img/circle.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal with two fellow CIRCLE students holding programme folders">
+          <figcaption>CIRCLE, Erasmus Mundus</figcaption>
+        </figure>
+        <figure>
+          <img src="img/chalmers.jpg" loading="lazy" decoding="async" alt="The CIRCLE cohort at Chalmers University of Technology">
+          <figcaption>The cohort, Chalmers</figcaption>
+        </figure>
+      </div></li>
+    <li><span class="when">2014 – 2018</span><strong>BSc (Honours) Environmental Science</strong>
+      <span class="d">University of Chittagong, Institute of Forestry and Environmental Sciences.</span></li>
+  </ul>
+</section>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:4px;
+  padding:18px 20px;position:relative;overflow:hidden}
+.tcard::after{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,var(--hot),var(--glow))}
+.tcard h4{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--glow);margin:0 0 .6em;font-weight:400}
+.tcard p{margin:0;font-size:.93rem;color:var(--muted)}
+</style>
+
+<style>
+.rug{margin-top:16px;background:linear-gradient(100deg,#1d1026,#241408 70%);
+  border:1px solid var(--line);border-radius:4px;padding:26px 28px;
+  display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.rug p{margin:0;font-family:var(--display);font-style:italic;font-size:1.22rem;
+  line-height:1.4;color:var(--ink);max-width:30ch;flex:1 1 260px;min-width:0}
+.rug img{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;
+  box-shadow:0 0 0 2px var(--cool),0 0 32px -6px var(--cool)}
+.langs{font-family:var(--mono);font-size:.78rem;color:var(--muted);
+  letter-spacing:.09em;margin-top:26px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));
+  gap:12px;margin-top:18px}
+.gal figure{margin:0;min-width:0}
+.gal figure.wide{grid-column:span 2}
+.gal img{width:100%;height:182px;object-fit:cover;display:block;border-radius:5px;
+  border:1px solid var(--line);box-shadow:0 16px 36px -18px #000}
+.gal figure.wide img{height:244px}
+.gal figcaption{font-family:var(--mono);font-size:.62rem;color:var(--muted);
+  letter-spacing:.11em;text-transform:uppercase;margin-top:8px}
+@media (max-width:460px){.gal figure.wide{grid-column:span 1}
+  .gal figure.wide img{height:182px}}
+.sub{font-family:var(--mono);font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--cool);margin:30px 0 0}
+</style>
+<section id="away">
+  <p class="num">07</p>
+  <p class="lbl">Away from the desk</p>
+  <div class="rug">
+    <img src="img/rugby.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal in a rugby jersey">
+    <p>I play rugby, on the wing. It is the one part of my week that rewards
+    running in a straight line.</p>
+  </div>
+  <div class="gal">
+    <figure class="wide">
+      <img src="img/rugby-match.jpg" loading="lazy" decoding="async" alt="Two rugby teams together after a match, mountains behind the pitch">
+      <figcaption>After the match</figcaption>
+    </figure>
+    <figure>
+      <img src="img/rugby-team.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal with his rugby club on a floodlit pitch">
+      <figcaption>Training night</figcaption>
+    </figure>
+  </div>
+
+  <p class="sub">Mountains and elsewhere</p>
+  <div class="gal">
+    <figure>
+      <img src="img/hiking.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal hiking above an alpine lake">
+      <figcaption>Hiking</figcaption>
+    </figure>
+    <figure>
+      <img src="img/hut.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal and three friends outside the Neue Reutlinger Hütte">
+      <figcaption>Neue Reutlinger Hütte, 2395 m</figcaption>
+    </figure>
+    <figure>
+      <img src="img/ski.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal skiing with friends in the Alps">
+      <figcaption>Skiing</figcaption>
+    </figure>
+    <figure>
+      <img src="img/desert.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal quad biking in the desert at sunset">
+      <figcaption>Desert, at sunset</figcaption>
+    </figure>
+  </div>
+
+  <p class="sub">Extra-curricular</p>
+  <div class="gal">
+    <figure class="wide">
+      <img src="img/stage-shadow.jpg" loading="lazy" decoding="async" alt="A silhouetted performer against a backlit screen during a shadow dance">
+      <figcaption>Shadow dance</figcaption>
+    </figure>
+    <figure>
+      <img src="img/stage-drama.jpg" loading="lazy" decoding="async" alt="Tawsif Faisal performing on stage in costume">
+      <figcaption>On stage</figcaption>
+    </figure>
+  </div>
+
+  <p class="langs">ENGLISH C2 &nbsp;/&nbsp; DEUTSCH B1 &nbsp;/&nbsp; বাংলা NATIVE
+  &nbsp;/&nbsp; हिन्दी / اردو</p>
+</section>
+
+</div>
+
+<style>
+.foot{margin-top:86px;padding:54px 0;border-top:1px solid var(--line);
+  background:radial-gradient(80% 160% at 50% 100%,#1d1220 0%,var(--ground) 68%)}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot a{font-family:var(--display);font-weight:700;font-size:clamp(1.2rem,3.6vw,1.75rem);
+  letter-spacing:-.01em;text-decoration:none;
+  background:linear-gradient(96deg,var(--glow),var(--hot));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.foot span{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.18em}
+</style>
+<footer class="foot"><div class="wrap">
+  <a href="mailto:skmdtawsiffaisal@gmail.com">skmdtawsiffaisal@gmail.com</a>
+  <span>DORNBIRN, AUSTRIA</span>
+</div></footer>
+
+<script>
+(function(){
+  var c=document.getElementById('flow'), x=c.getContext('2d');
+  var w=0,h=0,raf=0,comets=[],stars=[];
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var HUES=['255,106,61','255,194,75','255,154,61','63,208,224','212,86,156'];
+
+  function comet(seed){
+    var a = (-0.42 + Math.random()*0.84) + (Math.random()<0.5 ? 0 : Math.PI); // mostly across
+    var v = 0.22 + Math.random()*1.25;
+    return {a:a, v:v,
+      x: seed ? Math.random()*w : (Math.cos(a)>0 ? -90 : w+90),
+      y: seed ? Math.random()*h : Math.random()*h,
+      len: 34 + v*118, r: 0.8 + Math.random()*1.7,
+      c: HUES[(Math.random()*HUES.length)|0],
+      o: 0.22 + Math.random()*0.42};
+  }
+  function size(){
+    var b=c.getBoundingClientRect(), d=Math.min(devicePixelRatio||1,2);
+    w=b.width; h=b.height; c.width=w*d; c.height=h*d; x.setTransform(d,0,0,d,0,0);
+    var n=Math.round(Math.min(20,Math.max(8,w/66)));
+    comets=[]; for(var i=0;i<n;i++) comets.push(comet(true));
+    stars=[]; var m=Math.round(Math.min(110,w/9));
+    for(var k=0;k<m;k++) stars.push({x:Math.random()*w,y:Math.random()*h,
+      r:Math.random()*0.9+0.18,o:0.07+Math.random()*0.3});
+    draw();
+  }
+  function draw(){
+    x.clearRect(0,0,w,h);
+    for(var k=0;k<stars.length;k++){var s=stars[k];
+      x.globalAlpha=s.o; x.fillStyle='#cfe0ff';
+      x.beginPath(); x.arc(s.x,s.y,s.r,0,6.2832); x.fill();}
+    x.globalAlpha=1;
+    for(var i=0;i<comets.length;i++){
+      var p=comets[i], tx=p.x-Math.cos(p.a)*p.len, ty=p.y-Math.sin(p.a)*p.len;
+      var g=x.createLinearGradient(p.x,p.y,tx,ty);
+      g.addColorStop(0,'rgba('+p.c+','+p.o+')');
+      g.addColorStop(0.45,'rgba('+p.c+','+(p.o*0.28)+')');
+      g.addColorStop(1,'rgba('+p.c+',0)');
+      x.strokeStyle=g; x.lineWidth=p.r*1.7; x.lineCap='round';
+      x.beginPath(); x.moveTo(p.x,p.y); x.lineTo(tx,ty); x.stroke();
+      var gl=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*7);
+      gl.addColorStop(0,'rgba('+p.c+','+Math.min(1,p.o*1.5)+')');
+      gl.addColorStop(0.3,'rgba('+p.c+','+(p.o*0.4)+')');
+      gl.addColorStop(1,'rgba('+p.c+',0)');
+      x.fillStyle=gl; x.beginPath(); x.arc(p.x,p.y,p.r*7,0,6.2832); x.fill();
+      x.fillStyle='rgba(255,246,235,'+Math.min(1,p.o+0.3)+')';
+      x.beginPath(); x.arc(p.x,p.y,p.r*0.75,0,6.2832); x.fill();
+    }
+  }
+  function step(){
+    for(var i=0;i<comets.length;i++){
+      var p=comets[i];
+      p.x+=Math.cos(p.a)*p.v; p.y+=Math.sin(p.a)*p.v;
+      if(p.x< -p.len-120 || p.x> w+p.len+120 || p.y< -p.len-120 || p.y> h+p.len+120)
+        comets[i]=comet(false);
+    }
+    draw(); raf=requestAnimationFrame(step);
+  }
+  addEventListener('resize',function(){cancelAnimationFrame(raf);size();
+    if(!still)raf=requestAnimationFrame(step);});
+  size(); if(!still) raf=requestAnimationFrame(step);
+})();
+</script>
+</body>
+</html>
